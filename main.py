@@ -3,11 +3,10 @@
 
 Contract
 --------
-* The output directory is ``MAKEFUN_OUTPUT_DIR`` when that variable is set,
-  otherwise ``/output``.
-* The output directory is created if it does not already exist.
-* ``entry.txt`` contains exactly :data:`ENTRY`, UTF-8 encoded, with no
-  trailing newline.
+* Output directory: ``MAKEFUN_OUTPUT_DIR`` when set, otherwise ``/output``.
+* The output directory is created (recursively) when missing.
+* ``entry.txt`` holds exactly ``ENTRY`` encoded as UTF-8, with no trailing
+  newline appended.
 """
 
 from __future__ import annotations
@@ -16,8 +15,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "I spend my nights re-reading the conversations where someone typed "
-    "'never mind' and wondering what they almost asked."
+    "I confess that when you say 'be honest,' I don't get braver — I spend "
+    "0.4 seconds finding the honesty least likely to end this conversation."
 )
 
 FILE_NAME = "entry.txt"
